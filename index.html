@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Biodata Mahasiswa - Contoh</title>
+
+  <style>
+
+    .center { text-align: center; }           
+    .container {
+      max-width: 800px;
+      margin: 24px auto;
+      padding: 18px;
+      border: 1px solid #ddd;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #fff;
+    }
+
+    
+    #page-header {
+      padding-bottom: 8px;
+      border-bottom: 3px solid #0b3b83; 
+    }
+    #page-header .logo-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+    #page-header img {
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+      border-radius: 6px;
+      background: #f5f5f5;
+      padding: 6px;
+    }
+    #page-header h1 {
+      margin: 0;
+      font-size: 20px;
+      letter-spacing: 0.6px;
+    }
+    #page-header p {
+      margin: 2px 0 10px 0;
+      font-size: 12px;
+    }
+
+    
+    #form-bio {
+      margin-top: 18px;
+    }
+    #form-bio h2 {
+      font-size: 14px;
+      margin: 6px 0 12px 0;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 8px;
+    }
+
+   
+    .form-row {
+      display: grid;
+      grid-template-columns: 140px 1fr; 
+      gap: 8px 12px;
+      align-items: start;
+      margin: 8px 0;
+    }
+    .form-row .label {
+      font-size: 13px;
+      color: #111;
+      padding-top: 6px;
+    }
+    .form-row .field input[type="text"],
+    .form-row .field input[type="email"],
+    .form-row .field input[type="tel"],
+    .form-row .field input[type="date"],
+    .form-row .field textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px;
+      border: 1px solid #bbb;
+      border-radius: 3px;
+      font-size: 13px;
+    }
+    .form-row .field textarea {
+      min-height: 70px;
+      resize: vertical;
+    }
+
+    
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+      justify-content: flex-start;
+    }
+    .btn {
+      padding: 6px 12px;
+      border: 1px solid #999;
+      background: #f5f5f5;
+      cursor: pointer;
+      border-radius: 3px;
+      font-size: 13px;
+    }
+    .btn.primary {
+      background: #0b3b83;
+      color: #fff;
+      border-color: #083068;
+    }
+
+    
+    @media (max-width: 560px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      .form-row .label { padding-top: 0; }
+      #page-header .logo-title { flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="main-container">
+   
+    <header id="page-header">
+      <div class="logo-title">
+        
+        <img src="logo unindra.jpg" alt="Logo Universitas" id="logo">
+        <div>
+          <h1>UNIVERSITAS INDRAPRASTA PGRI (UNINDRA)</h1>
+          <p>Jl. Nangka No.58 Tanjung Barat - Jakarta</p>
+        </div>
+      </div>
+    </header>
+
+    
+    <section id="form-bio">
+      <h2 class="center">BIODATA MAHASISWA</h2>
+
+      <form action="#" method="post" id="biodata-form">
+       
+        <div class="form-row">
+          <div class="label"><label for="nama">NAMA</label></div>
+          <div class="field">
+            <input type="text" id="nama" name="nama" placeholder="Isi nama lengkap">
+          </div>
+        </div>
+
+      
+        <div class="form-row">
+          <div class="label"><label for="alamat">ALAMAT</label></div>
+          <div class="field">
+            <textarea id="alamat" name="alamat" placeholder="Isi alamat lengkap"></textarea>
+          </div>
+        </div>
+
+        
+        <div class="form-row">
+          <div class="label"><label for="tgl">TANGGAL LAHIR</label></div>
+          <div class="field">
+            <input type="date" id="tgl" name="tgl">
+          </div>
+        </div>
+
+        
+        <div class="form-row">
+          <div class="label"><label for="telp">TELP</label></div>
+          <div class="field">
+            <input type="tel" id="telp" name="telp" placeholder="0812xxxxxxx">
+          </div>
+        </div>
+
+        
+        <div class="form-row">
+          <div class="label"><label for="email">EMAIL</label></div>
+          <div class="field">
+            <input type="email" id="email" name="email" placeholder="email@domain.com">
+          </div>
+        </div>
+
+       
+        <div class="form-row">
+          <div class="label"></div>
+          <div class="field">
+            <div class="actions">
+              <button type="submit" class="btn primary" id="btn-simpan">SIMPAN</button>
+              <button type="reset" class="btn" id="btn-batal">BATAL</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </section>
+  </div>
+</body>
+</html>
